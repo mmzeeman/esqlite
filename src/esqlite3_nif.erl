@@ -219,7 +219,7 @@ bind_parameter_index(_Statement, _ParameterName) ->
 
 -spec step(Statement) -> StepResult when
       Statement :: esqlite3_stmt_ref(),
-      StepResult :: row() | '$done' | error().
+      StepResult :: row() | '$done' | '$busy' | error().
 step(_Statement) ->
     erlang:nif_error(nif_library_not_loaded).
 
